@@ -11,7 +11,7 @@ public class CartService(ICartRepository cartRepo, IProductRepository productRep
         return await cartRepo.GetCartAsync(userId, ct) ?? new Cart(userId);
     }
 
-    public async Task AddItemToCartAsync(string userId, Guid productId, int quantity, CancellationToken ct)
+    public async Task AddItemToCartAsync(string userId, int productId, int quantity, CancellationToken ct)
     {
         var cart = await GetCartAsync(userId, ct);
         var product = await productRepo.GetByIdAsync(productId, ct) 

@@ -30,4 +30,4 @@ public class CartsController(CartService cartService) : ControllerBase
     }
 }
 
-public record AddCartItemDto(Guid ProductId, int Quantity);
+public record AddCartItemDto(int ProductId, int Quantity);

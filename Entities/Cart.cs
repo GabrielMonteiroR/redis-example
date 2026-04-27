@@ -1,14 +1,25 @@
-﻿namespace RedisProject.Entities;
+﻿using System.Text.Json.Serialization;
+
+namespace RedisProject.Entities;
 
 public class Cart
 {
     public string UserId { get; private set; }
-    private readonly List<CartItem> _items = new();
-    public IReadOnlyCollection<CartItem> Items => _items.AsReadOnly();
+    
+    private List<CartItem> _items = new();
 
-    // Para concorrência e versionamento (Opcional, mas recomendado)
+    [JsonInclude]
+    [JsonPropertyName("items")]
+    public IReadOnlyCollection<CartItem> Items 
+    { 
+        get => _items.AsReadOnly(); 
+        private set => _items = value.ToList(); 
+    }
+    
     public string ETag { get; private set; } = Guid.NewGuid().ToString();
 
+    // Construtor principal
+    [JsonConstructor]
     public Cart(string userId)
     {
         UserId = userId;
