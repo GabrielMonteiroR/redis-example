@@ -1,0 +1,8 @@
+C:\Users\gmont\Desktop\RedisProject\RedisProject\obj\Debug\net10.0\RedisProject.csproj.AssemblyReference.cache
+C:\Users\gmont\Desktop\RedisProject\RedisProject\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\gmont\Desktop\RedisProject\RedisProject\obj\Debug\net10.0\RedisProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gmont\Desktop\RedisProject\RedisProject\obj\Debug\net10.0\RedisProject.AssemblyInfoInputs.cache
+C:\Users\gmont\Desktop\RedisProject\RedisProject\obj\Debug\net10.0\RedisProject.AssemblyInfo.cs
+C:\Users\gmont\Desktop\RedisProject\RedisProject\obj\Debug\net10.0\RedisProject.csproj.CoreCompileInputs.cache
+C:\Users\gmont\Desktop\RedisProject\RedisProject\obj\Debug\net10.0\RedisProject.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\gmont\Desktop\RedisProject\RedisProject\obj\Debug\net10.0\RedisProject.MvcApplicationPartsAssemblyInfo.cache

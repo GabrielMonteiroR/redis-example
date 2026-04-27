@@ -1,0 +1,21 @@
+﻿services:
+  redis-cart:
+    image: redis:alpine
+    container_name: redis_cart_db
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:6379:6379" 
+    command: >
+      redis-server
+      --requirepass ${REDIS_PASSWORD:-P@ssw0rdProd2026!} 
+      --appendonly yes 
+      --maxmemory 512mb 
+      --maxmemory-policy allkeys-lru 
+      --rename-command FLUSHALL "" 
+      --rename-command FLUSHDB "" 
+      --rename-command KEYS ""
+    volumes:
+      - redis_data:/data
+
+volumes:
+  redis_data:
